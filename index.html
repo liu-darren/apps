@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Domo Mail</title>
+<meta name="description" content="A personal, single-user tool that keeps a read-only copy of its owner's own mail on his own server.">
+<style>body{font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:#1a1a1a;background:#fff;max-width:40rem;margin:3rem auto;padding:0 1.25rem}h1{font-size:1.6rem;margin-bottom:.2rem}h2{font-size:1.1rem;margin-top:2rem}p.sub{color:#555;margin-top:0}a{color:#0b57d0}footer{margin-top:3rem;color:#555;font-size:.9rem;border-top:1px solid #ddd;padding-top:1rem}@media(prefers-color-scheme:dark){body{background:#111;color:#e8e8e8}p.sub,footer{color:#9a9a9a}a{color:#8ab4f8}footer{border-color:#333}}</style>
+</head>
+<body>
+<h1>Domo Mail</h1>
+<p class="sub">A personal tool. It has one user: me.</p>
+
+<p>Domo Mail keeps a read-only copy of my own Gmail mailbox on a server I own, so that my own software can help
+me sort through it.</p>
+
+<h2>What it does</h2>
+<ul>
+<li>It reads my mail through the Gmail API with one permission: “View your email messages and settings”
+(<code>gmail.readonly</code>).</li>
+<li>It stores a copy of those messages on my own server.</li>
+<li>It cannot send, delete, move, label or change anything in the mailbox.</li>
+</ul>
+
+<h2>What it does not do</h2>
+<ul>
+<li>It is not a product or a service, and nobody else can sign up for it or use it.</li>
+<li>It shares the mail with no one.</li>
+<li>This site has no analytics, no cookies and no forms. These two pages are all there is.</li>
+</ul>
+
+<h2>Turning it off</h2>
+<p>Access can be revoked at any time from the Google Account that granted it: Google Account → Security →
+third-party connections (<a href="https://myaccount.google.com/linkedapps">myaccount.google.com/linkedapps</a>)
+→ Domo Mail → remove access.</p>
+
+<p><a href="privacy.html">Privacy policy</a></p>
+
+<footer>Darren Liu · <a href="mailto:dev@liu-darren.me">dev@liu-darren.me</a></footer>
+</body>
+</html>
